@@ -1,0 +1,13 @@
+interface:
+  display_name: 怪盗漫画风小组汇报PPT
+  short_description: 复用红黑白灰漫画版式与倾斜卡片，生成课题汇报、成员分工与结果展示PPT
+  default_prompt: 使用 $p5-report-slides 为我制作一份怪盗漫画风小组汇报 PPT。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
